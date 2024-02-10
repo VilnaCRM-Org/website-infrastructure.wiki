@@ -34,7 +34,7 @@ In our pursuit of enhancing developer interaction with infrastructure and toolin
 
 ## Decision
 
-Due to rawness and existing suitable plan for our company we suggest on waiting for future releases of Kubiya.ai.
+Due to rawness and non existing suitable plan for our company we suggest on waiting for future releases of Kubiya.ai.
 
 ## Consequences
 
