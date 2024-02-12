@@ -14,7 +14,7 @@ Welcome to the documentation and Architectural Decision Records (ADRs) for our w
 
 ## Introduction
 
-This wiki serves as a central hub for all documentation related to our static website infrastructure project. Here, you can find information on how to get started, use the set up infrastructure, customize it to your needs, and also access our ADRs.
+This wiki serves as a central hub for all documentation related to our website infrastructure project. Here, you can find information on how to get started, use the set up infrastructure, customize it to your needs, and also access our ADRs.
 
 ## Documentation
 
