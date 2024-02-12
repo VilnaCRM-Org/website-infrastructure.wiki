@@ -1,57 +1,41 @@
-# ADR‐001 usage of Kubiya.ai
+# VilnaCRM Wiki
 
-- Status: Approved
-- Deciders: [@Kravalg](https://github.com/Kravalg), [@YapieRT](https://github.com/YapieRT)
-- Date: 2024-02-09
+Welcome to the documentation and Architectural Decision Records (ADRs) for our static website project.
 
-## Context and Problem Statement
+## Table of Contents
 
-In our pursuit of enhancing developer interaction with infrastructure and tooling, we are considering the adoption of Kubiya, a tool claiming to be a "ChatGPT for DevOps." The objective is to evaluate whether Kubiya is a suitable solution for our DevOps workflows and whether it aligns with our goals of improving efficiency, simplifying tasks, and providing a natural language interface.
+1. [Introduction](#introduction)
+2. [Documentation](#documentation)
+    - [Getting Started](#getting-started)
+    - [Customization](#customization)
+3. [Architectural Decision Records](#architectural-decision-records)
+    - [ADR-001: Class or functional components](ADR‐001-class-or-functional-components)
+4. [Contributing](#contributing)
 
-## Decision Drivers
+## Introduction
 
-- Ease of interaction for developers
-- Integration capabilities with existing infrastructure
-- Security of the tool
-- Documentation quality and support
-- Self-hosting feasibility
-- Affordability and value for the pricing
-- Scope and limitations of the tool
+This wiki serves as a central hub for all documentation related to our static website project. Here, you can find information on how to get started, use the website, customize it to your needs, and also access our ADRs.
 
-## Pros and Cons of the Kubiya
+## Documentation
 
-- Pros:
-  - Simplifies complex tasks through natural language commands.
-  - Offers self-hosting capabilities.
-  - Claims to be secure.
-  - Well-documented with customer support.
-  - Various integrations available.
-- Cons:
-  - Perceived as "pretty raw."
-  - Limited in scope.
-  - Pricing concerns.
-  - Users must exercise caution.
+### Getting Started
 
-## Decision
+- [Installation](https://github.com/VilnaCRM-Org/website/README.md)
 
-Due to rawness and non existing suitable plan for our company we suggest on waiting for future releases of Kubiya.ai.
+### Customization
 
-## Consequences
+- [Themes](docs/customization/themes.md)
 
-### Positive Consequences
+## Architectural Decision Records
 
-- Simplifies complex tasks for DevOps engineers.
-- Allows self-hosting, providing control over infrastructure.
-- Claims to be secure, supported by good documentation and customer support.
-- Offers various integrations, enhancing versatility.
-- Pricing concerns may not be so impactful on budget.
-- Kubiya will have time to exit "pretty raw" state.
+[ADR Template](https://github.com/VilnaCRM-Org/website/wiki/ADR-Template)
 
-### Negative Consequences
+ADR documents capture important architectural decisions made during the development of the static website. Each ADR is linked below:
 
-- Scope limitations may require additional tools for comprehensive DevOps tasks.
-- Users must exercise caution, indicating the need for careful implementation and usage.
+- [ADR-001: Class or functional components](ADR‐001-class-or-functional-components)
+- [ADR-002: for Selecting SSR Framework: Next.js vs. Astro](ADR‐002-for-Selecting-SSR-Framework:-Next.js-vs.-Astro)
+ 
 
-## Links
+## Contributing
 
-- [Offcial website of Kubiya](https://www.kubiya.ai)
+We welcome contributions from the community. If you'd like to contribute to the project or report issues, please refer to our [Contribution Guidelines](https://github.com/VilnaCRM-Org/website/CONTRIBUTING.md).
