@@ -14,17 +14,13 @@ Welcome to the documentation and Architectural Decision Records (ADRs) for our w
 
 ## Introduction
 
-This wiki serves as a central hub for all documentation related to our website infrastructure project. Here, you can find information on how to get started, use the set up infrastructure, customize it to your needs, and also access our ADRs.
+This wiki serves as a central hub for all documentation related to our website infrastructure project. Here, you can find information on how to get started, use the set up infrastructure, and also access our ADRs.
 
 ## Documentation
 
 ### Getting Started
 
 - [Installation](https://github.com/VilnaCRM-Org/website-infrastructure/README.md)
-
-### Customization
-
-- [Themes](docs/customization/themes.md)
 
 ## Architectural Decision Records
 
@@ -36,4 +32,4 @@ ADR documents capture important architectural decisions made during the developm
 
 ## Contributing
 
-We welcome contributions from the community. If you'd like to contribute to the project or report issues, please refer to our [Contribution Guidelines](https://github.com/VilnaCRM-Org/website/CONTRIBUTING.md).
+We welcome contributions from the community. If you'd like to contribute to the project or report issues, please refer to our [Contribution Guidelines](https://github.com/VilnaCRM-Org/website-infrastructure/CONTRIBUTING.md).
