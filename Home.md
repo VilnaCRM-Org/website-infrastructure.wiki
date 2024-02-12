@@ -1,4 +1,4 @@
-# ADR‐001 usage of kubiya
+# ADR‐001 usage of Kubiya.ai
 
 - Status: Approved
 - Deciders: [@Kravalg](https://github.com/Kravalg), [@YapieRT](https://github.com/YapieRT)
