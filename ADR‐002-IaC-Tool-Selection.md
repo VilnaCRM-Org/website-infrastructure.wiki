@@ -56,10 +56,6 @@ In our organization, we have recognized the need to adopt Infrastructure as Code
 - Free to use
 - Owned by Pulumi Corporation
 
-## Decision
-
---
-
 ## Consequences of each decisison
 
 ### Terraform:
@@ -97,6 +93,10 @@ In our organization, we have recognized the need to adopt Infrastructure as Code
 - Cons:
   - Learning curve may be steeper for teams not familiar with the chosen programming language, especially in infrastructure-related contexts.
   - Relatively smaller community compared to Terraform, resulting in fewer resources and community-contributed modules.
+
+## Decision
+
+--
 
 ## Links
 
