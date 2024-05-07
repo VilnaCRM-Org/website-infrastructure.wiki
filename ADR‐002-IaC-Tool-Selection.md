@@ -91,7 +91,7 @@ In our organization, we have recognized the need to adopt Infrastructure as Code
   - Provides real-time feedback and validation, enhancing developer productivity and reducing errors.
   - Offers built-in support for modern development practices like unit testing, continuous integration, and deployment pipelines.
 - Cons:
-  - Learning curve may be steeper for teams not familiar with the chosen programming language, especially in infrastructure-related contexts.
+  - Learning curve may be steeper for people not familiar with the chosen programming language, especially in infrastructure-related contexts.
   - Relatively smaller community compared to Terraform, resulting in fewer resources and community-contributed modules.
 
 ## Decision
