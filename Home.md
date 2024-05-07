@@ -29,7 +29,7 @@ This wiki serves as a central hub for all documentation related to our website i
 ADR documents capture important architectural decisions made during the development of the static website. Each ADR is linked below:
 
 - [ADR‐001: usage of Kubiya.ai](ADR‐001-usage-of-Kubiya.ai)
-- [ADR‐002: usage of Kubiya.ai](ADR-002:-IaC-Tool-Selection)
+- [ADR‐002: usage of Kubiya.ai](ADR‐002:-IaC-Tool-Selection)
 
 ## Contributing
 
