@@ -65,21 +65,21 @@ In our organization, we have recognized the need to adopt Infrastructure as Code
 ### Terraform:
 
 - Pros:
-  - Mature and widely adopted in the industry, with a large community and extensive documentation.
+  - Easy for use due to mature and wide adoption in the industry, with a large community and extensive documentation.
   - Declarative syntax allows for easy understanding and management of infrastructure as code.
   - Supports multiple cloud providers and third-party plugins, providing flexibility and scalability.
   - Terraform Enterprise offers additional features like collaboration, governance, and more advanced workflows for enterprise-level deployments.
 - Cons:
   - Can have a steep learning curve for beginners, especially when dealing with complex infrastructures.
-  - Limited support for imperative programming constructs, which may pose challenges for certain use cases.
-  - State management can become complex in large-scale deployments, requiring careful planning and maintenance.
+  - Limited support for imperative programming constructs, may pose challenges for certain use cases.
+  - State management can become more complex in large-scale deployments, requiring careful planning and maintenance.
   - Due to limitation of licensing creates difficulties for commercial use.
 
 ### OpenTofu:
 
 - Pros:
   - Offers a simpler and more lightweight alternative to Terraform, suitable for small to medium-sized projects.
-  - Built-in support for GitOps workflows, enabling seamless integration with version control systems.
+  - With built-in support for GitOps workflows, enabling seamless integration with version control systems.
   - Provides a user-friendly interface and intuitive syntax, reducing the learning curve for new users.
   - Focuses on speed and efficiency, with fast execution times for provisioning resources.
 - Cons:
