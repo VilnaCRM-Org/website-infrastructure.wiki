@@ -53,6 +53,7 @@ In our organization, we have recognized the need to adopt Infrastructure as Code
 - Everything is encrypted by default
 - Same-day support for native providers, can also rely on Terraform modules
 - Natively supports the full spectrum of Kubernetes resources, CRDs and has built-in Operator for deployments
+- Allows you to write your own [tests](https://www.pulumi.com/blog/testing-your-infrastructure-as-code-with-pulumi/) or use tools such as - [kics](https://www.kics.io/index.html)
 - Free to use
 - Owned by Pulumi Corporation
 
